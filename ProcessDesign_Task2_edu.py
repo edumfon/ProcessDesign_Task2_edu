@@ -16,7 +16,7 @@ def get_truth_table():
     expected_rows = 2**n
     print(f"Enter the truth table rows (total {expected_rows} rows):")
     truth_table = []
-    input_count = set()
+    ch_inputs =set()
 
 
 
@@ -321,3 +321,6 @@ def print_results(n, truth_table, canonical, indices, rows, cols, grid, groups, 
     print("\n6. Validation Result:")
     print(result)
 
+if __name__ == "__main__":
+    n, truth_table = get_truth_table()
+    print(n, truth_table)
